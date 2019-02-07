@@ -1,1 +1,0 @@
-# NICEST2 proposal page
