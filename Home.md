@@ -3,8 +3,6 @@ asdadadfs
 ddad
 dada
 dsaddas
-asd
-dasd
 addd
 ada
 da
